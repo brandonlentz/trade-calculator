@@ -1,0 +1,281 @@
+Earnings Scan Results — Next Trading Day: 2026-04-29
+Generated: 2026-04-28 22:13:29
+Total Scanned: 265 | Recommended: 24 | Consider: 50 | Avoid: 134 | Errors: 57
+================================================================================
+
+RECOMMENDED (all 3 criteria met)
+--------------------------------------------------------------------------------
+  ESRT     | Expected Move: 20.94%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  GEHC     | Expected Move: 6.2%     | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  OGE      | Expected Move: 5.41%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  SBRA     | Expected Move: 8.17%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  CLVT     | Expected Move: 19.92%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  FORM     | Expected Move: 19.23%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  EBAY     | Expected Move: 7.72%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  ETSY     | Expected Move: 10.96%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  ABBV     | Expected Move: 4.73%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  MTG      | Expected Move: 2.33%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  SFM      | Expected Move: 11.95%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  TDOC     | Expected Move: 10.25%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  LMND     | Expected Move: 13.61%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  VIAV     | Expected Move: 20.96%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  AVTR     | Expected Move: 18.45%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  FMC      | Expected Move: 16.71%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  CMG      | Expected Move: 9.13%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  BG       | Expected Move: 7.42%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  AFL      | Expected Move: 3.22%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  F        | Expected Move: 5.69%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  ADP      | Expected Move: 4.52%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  MSFT     | Expected Move: 7.37%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  ACHC     | Expected Move: 16.95%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+  VKTX     | Expected Move: 8.4%     | avg_volume: PASS | iv30_rv30: PASS | ts_slope: PASS
+
+CONSIDER (ts_slope + one other criterion)
+--------------------------------------------------------------------------------
+  JOE      | Expected Move: 8.25%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  SPOK     | Expected Move: 0.65%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  NHTC     | Expected Move: 81.38%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  NBIS     | Expected Move: 8.82%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  MDXG     | Expected Move: 68.38%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  CWH      | Expected Move: 18.72%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  MRAM     | Expected Move: 21.0%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  SNBR     | Expected Move: 48.46%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  NTGR     | Expected Move: 16.47%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  ADAM     | Expected Move: 12.3%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  TTMI     | Expected Move: 17.73%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  REGN     | Expected Move: 6.68%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  CBZ      | Expected Move: 15.7%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  PB       | Expected Move: 4.39%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  OTLY     | Expected Move: 21.79%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  COCO     | Expected Move: 14.82%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  FBRT     | Expected Move: 8.43%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  QTWO     | Expected Move: 12.56%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  PI       | Expected Move: 18.9%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  DQ       | Expected Move: 14.12%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  CMRE     | Expected Move: 10.6%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  MGPI     | Expected Move: 9.52%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  BBT      | Expected Move: 12.41%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  CVNA     | Expected Move: 12.91%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  EME      | Expected Move: 34.49%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  PRG      | Expected Move: 14.8%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  BIP      | Expected Move: 11.03%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  AER      | Expected Move: 7.53%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  CSTM     | Expected Move: 13.03%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  WING     | Expected Move: 18.27%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  PRCT     | Expected Move: 18.02%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  LXU      | Expected Move: 15.82%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  ICLR     | Expected Move: 17.17%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  OSW      | Expected Move: 7.68%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  SCI      | Expected Move: 5.18%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  GOOGL    | Expected Move: 5.65%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  MGM      | Expected Move: 6.48%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  HUM      | Expected Move: 8.82%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  SOFI     | Expected Move: 10.24%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  META     | Expected Move: 7.48%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  RM       | Expected Move: 12.21%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  TENB     | Expected Move: 14.68%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  AMZN     | Expected Move: 2.47%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  GD       | Expected Move: 4.42%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  AR       | Expected Move: 6.49%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  AXS      | Expected Move: 5.53%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  AFG      | Expected Move: 5.23%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: PASS
+  QCOM     | Expected Move: 8.35%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  CAR      | Expected Move: 16.13%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+  PSX      | Expected Move: 4.1%     | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: PASS
+
+AVOID
+--------------------------------------------------------------------------------
+  AMRZ     | Expected Move: None     | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: FAIL
+  TPB      | Expected Move: 15.37%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  LXP      | Expected Move: 7.45%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  CMPR     | Expected Move: 11.52%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  JBSS     | Expected Move: 12.32%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  AWRE     | Expected Move: 156.75%  | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  GTE      | Expected Move: 18.8%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  HSDT     | Expected Move: 20.43%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  SNDL     | Expected Move: 15.31%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  UAN      | Expected Move: 11.77%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  ACR      | Expected Move: 10.49%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  BNL      | Expected Move: 2.12%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: FAIL
+  ILPT     | Expected Move: 11.13%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  CUZ      | Expected Move: 6.83%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  SMSI     | Expected Move: 243.75%  | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  NWPX     | Expected Move: 6.99%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  OXSQ     | Expected Move: 12.43%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  BIPC     | Expected Move: 5.84%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  AMRN     | Expected Move: 10.57%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  BCYC     | Expected Move: 13.33%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  WH       | Expected Move: 6.67%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  EQIX     | Expected Move: 6.36%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  CNXN     | Expected Move: 2.51%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  IONS     | Expected Move: 6.58%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  SLGN     | Expected Move: 9.48%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  CTS      | Expected Move: 14.0%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  BHE      | Expected Move: 10.61%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  IEX      | Expected Move: 6.72%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  PPC      | Expected Move: 8.52%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  BLCO     | Expected Move: 31.17%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  AGIO     | Expected Move: 10.89%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  DKL      | Expected Move: 4.92%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  GKOS     | Expected Move: 15.3%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  NECB     | Expected Move: 9.11%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  BIIB     | Expected Move: 4.77%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  MAX      | Expected Move: 21.48%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  VMC      | Expected Move: 6.79%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  THG      | Expected Move: 3.9%     | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  RWT      | Expected Move: 8.26%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  RES      | Expected Move: 10.4%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: FAIL
+  PFS      | Expected Move: 23.49%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  PAG      | Expected Move: 6.19%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  NFG      | Expected Move: 5.35%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  MYRG     | Expected Move: 11.35%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  FIBK     | Expected Move: 7.08%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  TXO      | Expected Move: 7.13%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  GRMN     | Expected Move: 9.3%     | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  ORLY     | Expected Move: 5.6%     | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  ODFL     | Expected Move: 8.36%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  CFFN     | Expected Move: 1.27%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  EEFT     | Expected Move: 10.43%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  BLKB     | Expected Move: 22.93%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  WAY      | Expected Move: 11.89%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: FAIL
+  MUSA     | Expected Move: 8.53%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  IRT      | Expected Move: 2.91%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  CHEF     | Expected Move: 6.69%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  FMBH     | Expected Move: 40.78%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  VIRT     | Expected Move: 6.9%     | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  MORN     | Expected Move: 5.82%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  PLXS     | Expected Move: 12.52%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  MVBF     | Expected Move: 8.47%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  VICI     | Expected Move: 5.58%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  GRBK     | Expected Move: 7.75%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  ANIK     | Expected Move: None     | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  AM       | Expected Move: 5.03%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: FAIL
+  EIG      | Expected Move: 12.12%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  CBU      | Expected Move: 4.2%     | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  MTRN     | Expected Move: 7.84%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  AWK      | Expected Move: 5.18%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: FAIL
+  KRG      | Expected Move: 9.18%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  FSS      | Expected Move: 8.32%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  ETD      | Expected Move: 8.8%     | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  PSN      | Expected Move: 12.25%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  FVRR     | Expected Move: 10.14%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  GBFH     | Expected Move: 10.85%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  UFPI     | Expected Move: 5.09%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  TTEK     | Expected Move: 10.04%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  SLAB     | Expected Move: 2.53%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  SBAC     | Expected Move: 7.79%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  AVT      | Expected Move: 9.13%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  APH      | Expected Move: 11.27%   | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: FAIL
+  ALRS     | Expected Move: 10.37%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  TW       | Expected Move: 6.43%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  LAD      | Expected Move: 8.31%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  SWK      | Expected Move: 11.17%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  LII      | Expected Move: 9.66%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  GTLS     | Expected Move: 0.6%     | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  REG      | Expected Move: 3.67%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  HAYW     | Expected Move: 6.65%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  ALKT     | Expected Move: 15.06%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  FCPT     | Expected Move: 19.59%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  SITE     | Expected Move: 6.82%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  MITT     | Expected Move: 11.6%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  FPI      | Expected Move: 7.8%     | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  FTAI     | Expected Move: 9.7%     | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  JKS      | Expected Move: 13.2%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  VRSK     | Expected Move: 9.59%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  LUNG     | Expected Move: 58.94%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  FTCI     | Expected Move: 12.55%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  CAKE     | Expected Move: 8.85%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  MAT      | Expected Move: 10.82%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  INVH     | Expected Move: 5.51%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  DK       | Expected Move: 11.09%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  CVI      | Expected Move: 14.62%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  BXMT     | Expected Move: 4.87%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  CHRW     | Expected Move: 10.48%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  MAA      | Expected Move: 4.53%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  YUM      | Expected Move: 5.3%     | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  UDR      | Expected Move: 8.35%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  YUMC     | Expected Move: 9.51%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  RRR      | Expected Move: 8.55%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  NAVI     | Expected Move: 6.82%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  MC       | Expected Move: 7.5%     | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  CVRX     | Expected Move: 19.05%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  ALGN     | Expected Move: 10.94%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  CNMD     | Expected Move: 8.02%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  CTSH     | Expected Move: 9.07%    | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  EVR      | Expected Move: 8.68%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  EG       | Expected Move: 6.12%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  SNCY     | Expected Move: 15.63%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  FLS      | Expected Move: 9.11%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: FAIL
+  ALL      | Expected Move: 5.27%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  TYL      | Expected Move: 10.35%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  SMG      | Expected Move: 10.06%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  WWD      | Expected Move: 10.92%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  EXTR     | Expected Move: 13.93%   | avg_volume: PASS | iv30_rv30: PASS | ts_slope: FAIL
+  GNRC     | Expected Move: 10.02%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  CRS      | Expected Move: 11.67%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  DAN      | Expected Move: 11.83%   | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  KLAC     | Expected Move: 10.9%    | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: FAIL
+  CLB      | Expected Move: 13.86%   | avg_volume: FAIL | iv30_rv30: FAIL | ts_slope: PASS
+  ETR      | Expected Move: 4.95%    | avg_volume: PASS | iv30_rv30: FAIL | ts_slope: FAIL
+  APD      | Expected Move: 6.25%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+  ASND     | Expected Move: 8.83%    | avg_volume: FAIL | iv30_rv30: PASS | ts_slope: FAIL
+
+ERRORS / SKIPPED
+--------------------------------------------------------------------------------
+  FT       | Error: No options found for stock symbol 'FT'.
+  EMF      | Error: No options found for stock symbol 'EMF'.
+  HUHU     | Error: No options found for stock symbol 'HUHU'.
+  JMSB     | Error: No options found for stock symbol 'JMSB'.
+  ASIC     | Error: No options found for stock symbol 'ASIC'.
+  GNRV     | Error: No options found for stock symbol 'GNRV'.
+  BASA     | Error: No options found for stock symbol 'BASA'.
+  MHH      | Error: No options found for stock symbol 'MHH'.
+  KCLI     | Error: No options found for stock symbol 'KCLI'.
+  FNMA     | Error: No options found for stock symbol 'FNMA'.
+  SOMC     | Error: No options found for stock symbol 'SOMC'.
+  PCLB     | Error: No options found for stock symbol 'PCLB'.
+  OXBC     | Error: No options found for stock symbol 'OXBC'.
+  NSARO    | Error: No options found for stock symbol 'NSARO'.
+  LBSR     | Error: No options found for stock symbol 'LBSR'.
+  FFWC     | Error: No options found for stock symbol 'FFWC'.
+  BORT     | Error: No options found for stock symbol 'BORT'.
+  ELME     | Error: Could not determine ATM IV for any expiration dates.
+  VRE      | Error: Could not determine ATM IV for any expiration dates.
+  PLPC     | Error: No options found for stock symbol 'PLPC'.
+  CLMB     | Error: No options found for stock symbol 'CLMB'.
+  HWBK     | Error: No options found for stock symbol 'HWBK'.
+  FUSB     | Error: No options found for stock symbol 'FUSB'.
+  LARK     | Error: No options found for stock symbol 'LARK'.
+  IHT      | Error: No options found for stock symbol 'IHT'.
+  RJET     | Error: No options found for stock symbol 'RJET'.
+  LKNCY    | Error: No options found for stock symbol 'LKNCY'.
+  GOVX     | Error: No options found for stock symbol 'GOVX'.
+  HUBC     | Error: No options found for stock symbol 'HUBC'.
+  ELC      | Error: No options found for stock symbol 'ELC'.
+  HFBL     | Error: No options found for stock symbol 'HFBL'.
+  AEHL     | Error: No options found for stock symbol 'AEHL'.
+  ETNB     | Error: No options found for stock symbol 'ETNB'.
+  NCSM     | Error: No options found for stock symbol 'NCSM'.
+  PLYM     | Error: No options found for stock symbol 'PLYM'.
+  NXTC     | Error: No options found for stock symbol 'NXTC'.
+  BELFA    | Error: No options found for stock symbol 'BELFA'.
+  MGRC     | Error: Could not determine ATM IV for any expiration dates.
+  XFOR     | Error: No options found for stock symbol 'XFOR'.
+  ZEUS     | Error: No options found for stock symbol 'ZEUS'.
+  FNWB     | Error: No options found for stock symbol 'FNWB'.
+  PRO      | Error: No options found for stock symbol 'PRO'.
+  SDHC     | Error: No options found for stock symbol 'SDHC'.
+  PFIS     | Error: No options found for stock symbol 'PFIS'.
+  NVEE     | Error: No options found for stock symbol 'NVEE'.
+  UE       | Error: Could not determine ATM IV for any expiration dates.
+  FNWD     | Error: No options found for stock symbol 'FNWD'.
+  GAUZ     | Error: No options found for stock symbol 'GAUZ'.
+  DNB      | Error: No options found for stock symbol 'DNB'.
+  CMLS     | Error: No options found for stock symbol 'CMLS'.
+  EXAS     | Error: No options found for stock symbol 'EXAS'.
+  SPR      | Error: No options found for stock symbol 'SPR'.
+  K        | Error: No options found for stock symbol 'K'.
+  JNPR     | Error: No options found for stock symbol 'JNPR'.
+  CASI     | Error: No options found for stock symbol 'CASI'.
+  STRM     | Error: No options found for stock symbol 'STRM'.
+  ITRM     | Error: No options found for stock symbol 'ITRM'.
