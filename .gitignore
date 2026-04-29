@@ -1,0 +1,4 @@
+earnings_results_*.txt
+__pycache__/
+*.pyc
+.DS_Store
